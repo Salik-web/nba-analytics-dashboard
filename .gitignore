@@ -1,0 +1,30 @@
+# Claude Code internal
+.claude/
+
+# Environment
+.env
+venv/
+
+# Model artifacts (large binary files)
+models/artifacts/*.pkl
+
+# Cache (auto-regenerated)
+cache/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
